@@ -1,4 +1,3 @@
-# Orchestrion
 Artist-Critic A.I. aimed at autonomous composition of musical pieces, featuring weighted genres and unsupervised learning of stochastic style. 
 
 ## What is it?
