@@ -8,5 +8,7 @@ The end result are (hopefully) novel musical compositions unfettered by impressi
 ## Contributors
 
 Scott Mudge
+
 mail@scottmudge.com
+
 http://www.scottmudge.com
